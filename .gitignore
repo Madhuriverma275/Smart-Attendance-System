@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+attendance.db
+
+.env
+
+.vscode/
+
+dataset/
